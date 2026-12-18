@@ -1,0 +1,6 @@
+d5ee9da8c2c342b16b043c28fbedc4dbd8c5be9ca4a22cdcd9f2062a3e5f03ab  weights/ft100-out-cr16.pt
+602ea22c7d072c9cd8a96c698daa4eee52c5d306de5ab8b199d936cd210d5e13  weights/ft100-out-cr4.pt
+69bed0ad95df54af43a490330fbc02f8b641b4104e9b729721dd9703db228ba8  weights/original-in-cr16.pt
+5d3c6c8327dcb682459f326c73905baaf9a6cb58c200ebd4f3de2cef843d2460  weights/original-in-cr4.pt
+a9630932ed840dc9d714024f8879e6fc7e19be385963a75ba7f11160a05583fa  weights/original-out-cr16.pt
+16c89f4e8fd0bcf2279013ea3121e9e7d0489d35c318a570c1ffce4517effc7c  weights/original-out-cr4.pt
