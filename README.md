@@ -1,5 +1,7 @@
 # CSI-StripeFormer
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue)](LICENSE)
+
 [中文说明](README.zh-CN.md) · [Paper](https://www.chenhuangxun.com/files/infocom23-csistripeformer.pdf) · [Test results](results.csv) · [Weights](weights/) · [COST2100 Fixed](https://github.com/tangshunpu/COST2100_Outdoor)
 
 Independent PyTorch reproduction of CSI-StripeFormer for massive MIMO channel feedback. We release six validation-selected models and compare their performance on the original CsiNet files and the regenerated Outdoor splits.
