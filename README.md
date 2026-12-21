@@ -86,7 +86,7 @@ All recipes use Adam, MSE, seed 42 and per-step scheduling. For FT100 we tried p
 
 ## Citation and license
 
-Please cite [the original paper](https://doi.org/10.1109/INFOCOM53939.2023.10229094) for the architecture. This independent implementation is released under the [MIT License](LICENSE).
+Please cite [the original paper](https://doi.org/10.1109/INFOCOM53939.2023.10229094) for the architecture. This independent implementation and its repository materials are released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials, including linked datasets, retain their own terms. This change does not alter the terms of earlier MIT-licensed revisions.
 
 ```bibtex
 @inproceedings{hu2023csistripeformer,
