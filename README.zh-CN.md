@@ -1,5 +1,7 @@
 # CSI-StripeFormer 独立复现
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue)](LICENSE)
+
 [English](README.md) · [原文](https://www.chenhuangxun.com/files/infocom23-csistripeformer.pdf) · [完整分数](results.csv) · [模型权重](weights/) · [COST2100 Fixed](https://github.com/tangshunpu/COST2100_Outdoor/blob/main/README.zh-CN.md)
 
 我们用 PyTorch 独立复现了 CSI-StripeFormer，公开训练、微调、评估代码和六份按验证集选出的模型权重。下表所有复现实验均可直接加载权重复核。
