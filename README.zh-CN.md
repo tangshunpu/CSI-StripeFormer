@@ -86,4 +86,4 @@ python evaluate.py --data COST2100-Fixed --checkpoint runs/ft100-cr4/best.pt
 
 ## 引用与许可
 
-模型架构请引用 [Hu 等人的原论文](https://doi.org/10.1109/INFOCOM53939.2023.10229094)，[英文说明](README.md#citation-and-license)提供 BibTeX。本仓库的独立实现采用 [MIT 许可](LICENSE)。
+模型架构请引用 [Hu 等人的原论文](https://doi.org/10.1109/INFOCOM53939.2023.10229094)，[英文说明](README.md#citation-and-license)提供 BibTeX。本仓库的独立实现及自有材料采用 [MIT + NO CLAUDE（MITNC-1.0）许可](LICENSE)。第三方材料（包括外链数据集）仍适用其原条款；此前按 MIT 发布的版本不受本次变更影响。
